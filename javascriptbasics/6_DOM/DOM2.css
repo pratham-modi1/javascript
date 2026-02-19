@@ -1,0 +1,26 @@
+.box{
+
+height: 100px;
+width:100px;
+background-color: aqua;
+display: flex;
+justify-content: center;
+text-align: center;
+border: 2px solid black;
+margin-top: 1S0px;
+
+}
+
+#fruits{
+
+    height: 100px;
+width:100px;
+background-color: aqua;
+display: flex;
+justify-content: center;
+text-align: center;
+border: 2px solid black;
+margin-top: 1S0px;
+
+
+}

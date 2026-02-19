@@ -1,0 +1,16 @@
+.contentos{
+
+    background-color: aqua;
+    color: aliceblue;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.newclass {
+    background-color: green;
+}
+

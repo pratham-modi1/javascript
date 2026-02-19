@@ -1,0 +1,44 @@
+LECTURE 1 
+1. How to declare a variable/object using var/let/const and also find its datatype using typeof
+2. How to print it using console.log 
+
+LECTURE 2
+1. How to give a prompt and alert when the user opens your page
+2. Conditional statements like if-else-if, ternary operator and switch statemenet
+3. Arithmetic, Logical and Equality Operators like "===" ie strict equality operator
+
+LECTURE 3 
+1. Type Conversion of variable using -> var1 = number(var1)
+2. For, While, Do While, For-Of(Strings, arrays) and For-In(Objects, arrays) loops.
+3. String methods like .toUpperCase(), .trim(), .concat(), .slice(), .replace() from notes.
+
+LECTURE 4
+1. Arrays and their methods like [.unshift() & .shift()] for start and [.push(), .pop(),] for end
+2. .splice(startidx, delcnt, newEl1..) method to modify original arrays
+3. .slice(startidx, endidx) method to create a copy of that arrays
+
+LECTURE 5
+1. Declaring functions using 'function abc(){...}' or "const fxnname=(var)=>{...}" 
+2. .forEach((val)=>{...}) loop, .map(), .filter() and .reduce() methods in arrays
+
+
+LECTURE 6
+1.The DOM (Document Object Model) is used by JavaScript to communicate with and manipulate HTML.
+2. Modify nodes by node.innertext(), .style.color(), .style.Backgroundcolor()
+
+LECTURE 7
+1. Select query and perform event using "node.event = (e) => {...}" such as mouse-enter, click etc
+2. Usage of .addEventListener("mouseenter",fxn) for same pupose but more control and flexibility
+
+LECTURE 8
+1. Understanding how to create element directly by JS and also usage of ClassList
+
+LECTURE 9
+1. Creating a miniproject using all the concepts so far
+
+LECTURE 10 OOPS
+1. Object creation using "const" and obj inheritance using .__proto__ 
+2. Classes have inheritance using extends keyword
+3. Constructors of parent class must be called first using super() keyword
+
+LECTURE 11 ASYNC prog

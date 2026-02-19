@@ -1,0 +1,94 @@
+upload to gpt
+Got you, Pratham. You don’t need to remember everything — just the core DOM syntax that actually matters. Here are very short, non-repeating notes (only unique concepts).
+
+DOM Short Notes (Only What You Must Remember)
+1. Select Elements
+
+Main one (remember this only):
+
+document.querySelector("selector")
+
+
+Selects first matching element using CSS selector.
+
+Examples:
+
+document.querySelector("#id")
+document.querySelector(".class")
+document.querySelector("div")
+
+document.querySelectorAll("selector")
+
+
+Selects all matching elements → returns NodeList (loop needed)
+
+2. Loop Through Multiple Elements
+for (let el of elements) {
+  // use el
+}
+
+
+Used with querySelectorAll().
+
+3. Change Content
+element.innerText = "text";     // visible text
+element.innerHTML = "<b>text</b>"; // HTML content
+element.textContent            // includes hidden text
+
+
+Append text:
+
+element.innerText += " more";
+
+4. Get / Set Attributes
+element.getAttribute("name")
+element.setAttribute("name", "value")
+
+
+Example:
+
+img.setAttribute("src", "pic.png");
+
+5. Change Style
+element.style.property = "value"
+
+
+Example:
+
+element.style.backgroundColor = "red";
+
+
+(CamelCase only)
+
+6. Create and Add Elements
+
+Create:
+
+document.createElement("tag")
+
+
+Add:
+
+parent.append(child)
+parent.prepend(child)
+parent.before(child)
+parent.after(child)
+
+
+Remove:
+
+element.remove()
+
+7. Event / Popup (Basic)
+alert("Message");
+
+8. DOM Structure Access (Rarely used)
+document.body
+element.children
+element.childNodes
+
+
+Used to navigate DOM tree.
+
+9. Element Info
+element.tagName

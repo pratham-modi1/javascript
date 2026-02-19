@@ -1,0 +1,2 @@
+Here is the result : THIS IS FILE 1
+, THIS IS FILE 2 
